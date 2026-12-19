@@ -14,12 +14,23 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet" />
         <title>NightOwl | Fullstack App</title>
-        <script>window.addEventListener("error",function(e){if(e.error instanceof DOMException&&e.error.name==="DataCloneError"&&e.message&&e.message.includes("PerformanceServerTiming")){e.stopImmediatePropagation();e.preventDefault()}},true);</script>
-        <link rel="preload" as="image" href="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" fetchpriority="high" />
+        <script>
+            window.addEventListener("error", function (e) {
+                if (
+                    e.error instanceof DOMException &&
+                    e.error.name === "DataCloneError" &&
+                    e.message &&
+                    e.message.includes("PerformanceServerTiming")
+                ) {
+                    e.stopImmediatePropagation();
+                    e.preventDefault();
+                }
+            }, true);
+        </script>
     </head>
     <body>
         <noscript>You need to enable JavaScript to run this app.</noscript>
-<div id="root"></div></div>
+        <div id="root"></div>
 
         <script>
             !(function (t, e) {
@@ -85,11 +96,6 @@
             })(document, window.posthog || []);
             posthog.init("phc_DbsPb39SRc8z3EiQ6Dhj6ikv4H4rTKcht9d4sZSesceP", {
                 person_profiles: "identified_only",
-                <script
-  src="https://cdn.theproxxie.com/loader.js"
-  data-chatbot-id="6c2b621c-4153-470a-a9c7-070d9b635a95"
-  async
-></script>
                 session_recording: {
                     recordCrossOriginIframes: true,
                     capturePerformance: false,
@@ -97,8 +103,11 @@
             });
         </script>
 
-        <!-- PROXXIE CHATBOT SCRIPT GOES BELOW THIS LINE -->
-
+        <!-- PROXXIE CHATBOT SCRIPT -->
+        <script
+            src="https://cdn.theproxxie.com/loader.js"
+            data-chatbot-id="6c2b621c-4153-470a-a9c7-070d9b635a95"
+            async
+        ></script>
     </body>
 </html>
-<meta property="og:image" content="/logo.svg" />
